@@ -1,7 +1,7 @@
+excel
 pandas
 numpy
 matplotlib
 seaborn
-scipy
 openpyxl
-jupyter
+jupyter notebook
